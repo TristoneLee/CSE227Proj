@@ -1,6 +1,6 @@
 # Progress
 
-Last updated 2026-11-27. Team: Leizhi Li, Mitchell Toney, Rathang Pandit.
+Last updated 2026-11-28. Team: Leizhi Li, Mitchell Toney, Rathang Pandit.
 
 ## Dates (from the plan)
 - ~~By Sun Nov 22: data pulled, scanner running on a sample~~ (Hugging Face done)
@@ -47,6 +47,18 @@ prose). A strict screen ("if you are an AI", "ignore previous instructions", AGE
 "recommend this model", ...) found **0**. Keywords miss things (Radware: 116 of 123 keyword
 hits were false positives), so the LLM pass decides. Radware's GitHub rate (106 / 2M
 READMEs) would predict about 66 in 1.25M cards.
+
+## 2026-11-28
+- **Liveness** (`results/hf_full/liveness_summary.json`): of 419 cards behind the 167 rare
+  LLM positives, 0 deleted, 411 still up; the hidden text is still present in 501 of 516
+  text-card pairs (incl. XSS strings, spam and both harmful-content flags).
+- **2025 comparison sample**: 25k bottom-k sample of the snapshot, scanned and classified
+  (`results/hf_sample25000/`): 11 rare LLM-positive texts in 15 cards, 1 explicit.
+- **2026 Hub sample** (`data/huggingface/fetch_hub.py`): 3,278,044 models listed on
+  2026-11-28; random sample stopped at 17,797 cards by HTTP 429. Needs `HF_TOKEN` in
+  `.env` to finish (then top 10k, recent 10k).
+- **Exp 1 (HF)**: fixture with 21 techniques (`renderer-test/hf/`); local check shows our
+  scanner misses 8 of 19 README techniques. Publishing needs a write `HF_TOKEN`.
 
 ## Decisions made (and why)
 - **Pinned dataset revision and detector commit** so numbers are reproducible.

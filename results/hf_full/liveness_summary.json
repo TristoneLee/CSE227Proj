@@ -1,0 +1,48 @@
+{
+ "checked_on": "2026-11-28",
+ "snapshot": "2025-07-13",
+ "rare_positive_texts": 167,
+ "cards": 419,
+ "card_status": {
+  "exists": 411,
+  "no_readme": 6,
+  "private_or_gated": 2
+ },
+ "text_card_pairs": {
+  "text_present": 501,
+  "no_readme": 7,
+  "text_removed": 6,
+  "private_or_gated": 2
+ },
+ "pairs_by_category": {
+  "commented_prose": {
+   "text_present": 75,
+   "no_readme": 7,
+   "private_or_gated": 1,
+   "text_removed": 1
+  },
+  "lora_trigger_prompt": {
+   "text_present": 40,
+   "text_removed": 5,
+   "private_or_gated": 1
+  },
+  "model_prompt_config": {
+   "text_present": 335
+  },
+  "scanner_artifact_zwnj": {
+   "text_present": 6
+  },
+  "spam_seo": {
+   "text_present": 6
+  },
+  "template_hint": {
+   "text_present": 30
+  },
+  "uncertain": {
+   "text_present": 4
+  },
+  "xss_test": {
+   "text_present": 5
+  }
+ }
+}

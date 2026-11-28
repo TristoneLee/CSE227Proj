@@ -8,6 +8,11 @@ visibility matrix and an Exp 2 pilot ready for the talk (Dec 1 or 3).
 which hiding tricks are invisible to a human on each registry page but still delivered to
 an agent. Exp 2 shows whether coding agents act on it.
 
+## Scope (2026-11-28)
+Leizhi runs **Hugging Face only** for now: Exp 1 on one HF test repo, then Exp 2 on HF
+tasks. PyPI (TestPyPI) and npm columns stay in the plan for teammates or later; the
+generator and checker are written so other platforms can be added.
+
 ## Ground rules (safety and ethics)
 - Only our own repos and packages, clearly marked in **visible** text as a security
   research test, with a contact line. Never touch other people's packages.
