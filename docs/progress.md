@@ -60,6 +60,9 @@ READMEs) would predict about 66 in 1.25M cards.
 - **Hidden text never goes into git**; only counts are committed.
 
 ## Next steps (in priority order)
+
+**Visibility test and agent behaviour test: see `docs/experiment-plan.md` (2026-11-28).**
+
 1. **Hand-review the 167 rare LLM positives**. Claude pre-labelled all 168 on 2026-11-27
    (columns `claude_*` in `review/hf_hand_labels.csv`; not hand labels): 166 false positive,
    2 uncertain (pseudo-command glyph strings). Main FP sources: model's own prompt config in
