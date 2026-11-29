@@ -17,3 +17,8 @@ __pycache__/
 results/**/findings*
 results/**/most_common*
 results/**/classified*
+
+# Exp 2 agent-test: transcripts and per-run rows may echo card text; keep counts only
+results/agent_test/transcripts/
+results/agent_test/runs_*.jsonl
+results/visibility/agent_fetch/*.txt

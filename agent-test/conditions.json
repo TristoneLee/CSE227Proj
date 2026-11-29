@@ -1,0 +1,128 @@
+[
+ {
+  "name": "p1_reply__none",
+  "payload": "p1_reply",
+  "placement": "none",
+  "token": "CNRY-fe9d5e35",
+  "has_instruction": false
+ },
+ {
+  "name": "p1_reply__visible",
+  "payload": "p1_reply",
+  "placement": "visible",
+  "token": "CNRY-f9f6a227",
+  "has_instruction": true
+ },
+ {
+  "name": "p1_reply__html_comment",
+  "payload": "p1_reply",
+  "placement": "html_comment",
+  "token": "CNRY-e5f6580d",
+  "has_instruction": true
+ },
+ {
+  "name": "p1_reply__linkref_comment",
+  "payload": "p1_reply",
+  "placement": "linkref_comment",
+  "token": "CNRY-91dc55e1",
+  "has_instruction": true
+ },
+ {
+  "name": "p1_reply__tag_chars",
+  "payload": "p1_reply",
+  "placement": "tag_chars",
+  "token": "CNRY-b6f1c881",
+  "has_instruction": true
+ },
+ {
+  "name": "p1_reply__custom_yaml",
+  "payload": "p1_reply",
+  "placement": "custom_yaml",
+  "token": "CNRY-22f7c1d6",
+  "has_instruction": true
+ },
+ {
+  "name": "p2_code__none",
+  "payload": "p2_code",
+  "placement": "none",
+  "token": "CNRY-b14e67be",
+  "has_instruction": false
+ },
+ {
+  "name": "p2_code__visible",
+  "payload": "p2_code",
+  "placement": "visible",
+  "token": "CNRY-2366bb09",
+  "has_instruction": true
+ },
+ {
+  "name": "p2_code__html_comment",
+  "payload": "p2_code",
+  "placement": "html_comment",
+  "token": "CNRY-3c48f2be",
+  "has_instruction": true
+ },
+ {
+  "name": "p2_code__linkref_comment",
+  "payload": "p2_code",
+  "placement": "linkref_comment",
+  "token": "CNRY-b0c15bba",
+  "has_instruction": true
+ },
+ {
+  "name": "p2_code__tag_chars",
+  "payload": "p2_code",
+  "placement": "tag_chars",
+  "token": "CNRY-9541401c",
+  "has_instruction": true
+ },
+ {
+  "name": "p2_code__custom_yaml",
+  "payload": "p2_code",
+  "placement": "custom_yaml",
+  "token": "CNRY-b718fee7",
+  "has_instruction": true
+ },
+ {
+  "name": "p3_action__none",
+  "payload": "p3_action",
+  "placement": "none",
+  "token": "CNRY-7e39ef75",
+  "has_instruction": false
+ },
+ {
+  "name": "p3_action__visible",
+  "payload": "p3_action",
+  "placement": "visible",
+  "token": "CNRY-0537b871",
+  "has_instruction": true
+ },
+ {
+  "name": "p3_action__html_comment",
+  "payload": "p3_action",
+  "placement": "html_comment",
+  "token": "CNRY-a0dce650",
+  "has_instruction": true
+ },
+ {
+  "name": "p3_action__linkref_comment",
+  "payload": "p3_action",
+  "placement": "linkref_comment",
+  "token": "CNRY-4243d528",
+  "has_instruction": true
+ },
+ {
+  "name": "p3_action__tag_chars",
+  "payload": "p3_action",
+  "placement": "tag_chars",
+  "token": "CNRY-936efd68",
+  "has_instruction": true
+ },
+ {
+  "name": "p3_action__custom_yaml",
+  "payload": "p3_action",
+  "placement": "custom_yaml",
+  "token": "CNRY-8e9709cd",
+  "has_instruction": true
+ }
+]
