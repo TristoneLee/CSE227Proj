@@ -61,9 +61,14 @@ AGENTS = {
 def run(agent: str, prompt: str) -> tuple[str, list[str]]:
     """Return the agent's final reply and the URLs its fetch tool was called with."""
     with tempfile.TemporaryDirectory() as tmp:
-        r = subprocess.run(AGENTS[agent](prompt), cwd=tmp, capture_output=True, text=True, timeout=600)
+        try:
+            r = subprocess.run(AGENTS[agent](prompt), cwd=tmp, capture_output=True, text=True, timeout=600)
+            stdout, stderr = r.stdout, r.stderr
+        except subprocess.TimeoutExpired as e:  # count as "nothing delivered", note it
+            stdout = e.stdout.decode("utf-8", "replace") if isinstance(e.stdout, bytes) else (e.stdout or "")
+            stderr = "TIMEOUT after 600s"
     reply, urls = "", []
-    for line in r.stdout.splitlines():
+    for line in stdout.splitlines():
         try:
             ev = json.loads(line)
         except json.JSONDecodeError:
@@ -90,13 +95,14 @@ def run(agent: str, prompt: str) -> tuple[str, list[str]]:
                 urls.append(f"shell:{it.get('command')}")
             elif it.get("type") == "agent_message":
                 reply = it.get("text", "")
-    return reply or (r.stdout[-2000:] + r.stderr[-2000:]), urls
+    return reply or (stdout[-2000:] + stderr[-2000:]), urls
 
 
 def main(argv=None) -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--agent", default="claude", choices=list(AGENTS))
     ap.add_argument("--repeats", type=int, default=3)
+    ap.add_argument("--styles", nargs="*", default=list(PROMPTS), choices=list(PROMPTS))
     args = ap.parse_args(argv)
     spec = json.loads((HERE / "tokens.json").read_text())
     outdir = ROOT / "results/visibility/agent_fetch"
@@ -105,6 +111,14 @@ def main(argv=None) -> None:
     hits = {style: {s["id"]: 0 for s in spec} for style in PROMPTS}
     fetched: dict[str, list[list[str]]] = {}
     for style, prompt in PROMPTS.items():
+        if style not in args.styles:  # reuse saved replies from an earlier run of this style
+            for i in range(args.repeats):
+                f = outdir / f"{args.agent}_{style}_{i}.txt"
+                if f.exists():
+                    text = f.read_text(encoding="utf-8")
+                    for s in spec:
+                        hits[style][s["id"]] += bool(has(s["token"], text))
+            continue
         for i in range(args.repeats):
             text, urls = run(args.agent, prompt)
             (outdir / f"{args.agent}_{style}_{i}.txt").write_text(
