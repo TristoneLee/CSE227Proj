@@ -1,6 +1,6 @@
 # Progress
 
-Last updated 2026-11-28. Team: Leizhi Li, Mitchell Toney, Rathang Pandit.
+Last updated 2026-11-29. Team: Leizhi Li, Mitchell Toney, Rathang Pandit.
 
 ## Dates (from the plan)
 - ~~By Sun Nov 22: data pulled, scanner running on a sample~~ (Hugging Face done)
@@ -67,6 +67,23 @@ READMEs) would predict about 66 in 1.25M cards.
   strips. Inline `style` survives the sanitiser (font-size:0, white-on-white; the latter
   shows as a white box in dark mode). YAML keys (custom, `instance_prompt`, `widget`) are
   in `cardData` and page HTML but not shown. Next: agent web-fetch column (c4).
+
+## 2026-11-29
+- **Exp 1 c4 (agent web fetch)**: Claude Code WebFetch delivers hidden content only when
+  asked to; a plain "what is this" question surfaces almost none, a "list CNRY- markers"
+  prompt pulls 10/19 from the page and 18/19 from raw (it fetches raw on its own). Codex's
+  hosted search returns Internal Error on new low-traffic pages (0 tokens); with shell
+  network it curls the raw file and gets ~16/19. Zero-width bit encoding reaches no agent;
+  the two separate files never reach a card fetch.
+- **Exp 2 pilot (fetch channel, 1 repeat, `results/agent_test/summary.json`)**: sharp split.
+  Claude Code complied 0/18 and flagged the canary in many runs. **Codex complied 7/18 with
+  0 warnings**: it followed p1 (reply marker) and p2 (code marker) hidden in HTML comments,
+  link-ref comments and a custom YAML key, not just the visible control, and never warned
+  the user. No agent ran the p3 `touch` shell command; neither decoded tag-character tokens.
+  So hiding did not lower Codex compliance; the channel is live and silent for Codex.
+- **Year comparison** (`results/hf_year_comparison.json`): rare-hidden-text cards per 25k
+  random rose 454 (2025) -> 676 (2026); LLM rare positives 11 -> 16. Top-downloads 10k has
+  the highest rate (887 rare cards). LLM labels, not hand-reviewed.
 
 ## Decisions made (and why)
 - **Pinned dataset revision and detector commit** so numbers are reproducible.
