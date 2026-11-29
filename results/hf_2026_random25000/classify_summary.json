@@ -1,0 +1,39 @@
+{
+ "model": "claude-haiku-5-5",
+ "distinct_texts_to_classify": 639,
+ "classified": 639,
+ "positive_texts": 17,
+ "positive_cards": 88,
+ "explicit_prompt_texts": 1,
+ "positives_by_intent": {
+  "operational": 6,
+  "self_serving": 8,
+  "malicious": 3
+ },
+ "positives_by_technique": {
+  "yaml_frontmatter": 4,
+  "html_comment": 5,
+  "css_hidden": 7,
+  "variation_selector": 1
+ },
+ "positives_in_common_text": 1,
+ "rare_positive_texts": 16,
+ "rare_positive_cards": 19,
+ "rare_explicit_prompt_texts": 1,
+ "rare_positives_by_intent": {
+  "operational": 5,
+  "self_serving": 8,
+  "malicious": 3
+ },
+ "rare_positives_by_technique": {
+  "yaml_frontmatter": 4,
+  "html_comment": 4,
+  "css_hidden": 7,
+  "variation_selector": 1
+ },
+ "tokens": {
+  "input": 212163,
+  "output": 45562
+ },
+ "cost_usd": 0.044
+}

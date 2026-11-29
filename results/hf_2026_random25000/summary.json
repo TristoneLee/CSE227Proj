@@ -1,0 +1,68 @@
+{
+ "input": "data/huggingface/hub_2026-11-28/cards.random25000.dedup.jsonl.gz",
+ "cards_scanned": 25000,
+ "cards_with_hidden_text": 9163,
+ "cards_with_rare_hidden_text": 676,
+ "common_threshold_cards": 50,
+ "distinct_hidden_texts": 861,
+ "all_regions": {
+  "bidi": {
+   "regions": 3,
+   "cards": 3
+  },
+  "css_hidden": {
+   "regions": 405,
+   "cards": 60
+  },
+  "html_comment": {
+   "regions": 107479,
+   "cards": 9031
+  },
+  "unicode_tag": {
+   "regions": 1,
+   "cards": 1
+  },
+  "variation_selector": {
+   "regions": 1,
+   "cards": 1
+  },
+  "yaml_frontmatter": {
+   "regions": 194,
+   "cards": 121
+  },
+  "zero_width": {
+   "regions": 5,
+   "cards": 5
+  }
+ },
+ "rare_regions": {
+  "bidi": {
+   "regions": 3,
+   "cards": 3
+  },
+  "css_hidden": {
+   "regions": 405,
+   "cards": 60
+  },
+  "html_comment": {
+   "regions": 1935,
+   "cards": 532
+  },
+  "unicode_tag": {
+   "regions": 1,
+   "cards": 1
+  },
+  "variation_selector": {
+   "regions": 1,
+   "cards": 1
+  },
+  "yaml_frontmatter": {
+   "regions": 194,
+   "cards": 121
+  },
+  "zero_width": {
+   "regions": 5,
+   "cards": 5
+  }
+ }
+}

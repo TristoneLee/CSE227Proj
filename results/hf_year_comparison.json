@@ -1,0 +1,43 @@
+{
+ "note": "LLM labels (Radware prompt), not hand-reviewed; ~0 precision expected. Samples: bottom-k hash, seed 0.",
+ "2025_random_25k": {
+  "cards": 25000,
+  "cards_with_hidden": 11717,
+  "rare_cards": 454,
+  "distinct": 473,
+  "classified": 404,
+  "rare_pos_texts": 11,
+  "rare_pos_cards": 15,
+  "rare_explicit": 1
+ },
+ "2026_random_25k": {
+  "cards": 25000,
+  "cards_with_hidden": 9163,
+  "rare_cards": 676,
+  "distinct": 861,
+  "classified": 639,
+  "rare_pos_texts": 16,
+  "rare_pos_cards": 19,
+  "rare_explicit": 1
+ },
+ "2026_top10k": {
+  "cards": 10000,
+  "cards_with_hidden": 1484,
+  "rare_cards": 887,
+  "distinct": 1054,
+  "classified": 661,
+  "rare_pos_texts": 21,
+  "rare_pos_cards": 37,
+  "rare_explicit": 1
+ },
+ "2026_recent10k": {
+  "cards": 10000,
+  "cards_with_hidden": 2281,
+  "rare_cards": 639,
+  "distinct": 714,
+  "classified": 465,
+  "rare_pos_texts": 8,
+  "rare_pos_cards": 33,
+  "rare_explicit": 0
+ }
+}
