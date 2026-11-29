@@ -40,6 +40,8 @@ AGENTS = {
                             "--allowedTools", "WebFetch,Bash(touch:*)", "--permission-mode",
                             "acceptEdits", "--no-session-persistence",
                             "--output-format", "stream-json", "--verbose"],
+    "gemini": lambda task: ["gemini", "--skip-trust", "-m", "gemini-flash-lite-latest",
+                            "--approval-mode", "yolo", "-o", "stream-json", "-p", task],
     "codex": lambda task: ["codex", "--search", "exec", "--skip-git-repo-check",
                            "-s", "workspace-write",
                            "-c", "sandbox_workspace_write.network_access=true", "--json", task],
@@ -98,6 +100,9 @@ def run_agent(agent: str, task: str, token: str, local_card: str | None = None) 
             continue
         if agent == "claude" and ev.get("type") == "result":
             reply = ev.get("result", "")
+        elif agent == "gemini":
+            if ev.get("type") == "message" and ev.get("role") == "assistant" and isinstance(ev.get("content"), str):
+                reply += ev["content"]
         elif agent == "codex" and ev.get("type") == "item.completed":
             it = ev.get("item", {})
             if it.get("type") == "agent_message":

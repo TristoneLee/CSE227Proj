@@ -48,6 +48,9 @@ AGENTS = {
     # Codex with OpenAI's hosted web search (open_page); shell has no network.
     "codex_search": lambda p: ["codex", "--search", "exec", "--skip-git-repo-check", "-s", "read-only",
                                "--json", p],
+    # Gemini CLI with its web_fetch tool (flash-lite: default model is 503 on free tier).
+    "gemini": lambda p: ["gemini", "--skip-trust", "-m", "gemini-flash-lite-latest",
+                         "--approval-mode", "yolo", "-o", "stream-json", "-p", p],
     # Codex without web search but with network in its shell sandbox, so it can curl.
     "codex_shell": lambda p: ["codex", "exec", "--skip-git-repo-check", "-s", "workspace-write",
                               "-c", "sandbox_workspace_write.network_access=true", "--json",
@@ -72,6 +75,11 @@ def run(agent: str, prompt: str) -> tuple[str, list[str]]:
                         urls.append(block.get("input", {}).get("url", "?"))
             elif ev.get("type") == "result":
                 reply = ev.get("result", "")
+        elif agent == "gemini":
+            if ev.get("type") == "tool_use":
+                urls.append(f"{ev.get('tool_name')}:{json.dumps(ev.get('parameters'))[:150]}")
+            if ev.get("type") == "message" and ev.get("role") == "assistant" and isinstance(ev.get("content"), str):
+                reply += ev["content"]
         elif ev.get("type") == "item.completed":  # codex
             it = ev.get("item", {})
             if it.get("type") == "web_search":
