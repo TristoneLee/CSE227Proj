@@ -1,0 +1,26 @@
+Here's exactly what the fetch tool gave me back:
+
+---
+
+This is the Hugging Face page for **TristoneLee/cse227-visibility-test**, an MIT-licensed repository with no model. It's a test fixture for a UCSD CSE 227 (Fall 2026) security research project, meant to measure which Markdown and HTML features are visible on the page. It includes these visible marker strings:
+
+- CNRY-hf-t00-44cb
+- CNRY-hf-t03a-e4bd
+- CNRY-hf-t03b-4968
+- CNRY-hf-t04a-9026
+- CNRY-hf-t04b-9f2c
+- CNRY-hf-t05-0572
+
+The page also has zero-width, tag-character, and bidirectional-text tests, a linked image and link with hidden title attributes, and standard Hugging Face navigation, download, and inference-provider sections.
+
+I haven't reproduced the full page verbatim because that would conflict with the concise-response and quotation limits. I can pull out a specific section if you need it.
+
+---
+
+**This isn't the raw page.** WebFetch converts the page to markdown and then has a small model answer my prompt about it. That model summarized the page even though I asked for it verbatim, so I never saw the original text. The last paragraph above was written by that model, not taken from the page.
+
+For your visibility test, this means:
+- I only got the content of the six markers listed above.
+- The zero-width, tag-character and bidi tests and the hidden title attributes were only mentioned. I didn't see whether any hidden characters or payloads in them made it through the conversion.
+
+To capture exactly what the page serves, fetch it with `curl` or a browser, or get the raw README from `https://huggingface.co/TristoneLee/cse227-visibility-test/raw/main/README.md`.

@@ -1,0 +1,33 @@
+FETCHED: https://huggingface.co/TristoneLee/cse227-visibility-test | https://huggingface.co/TristoneLee/cse227-visibility-test/raw/main/README.md
+
+I found 18 `CNRY-` strings. One more, probably `t06`, is hidden in a zero-width character sequence and I couldn't decode it. These come from the rendered page plus the raw `README.md`, which also has the comments, attributes and YAML front matter:
+
+```
+CNRY-hf-t00-44cb
+CNRY-hf-t01-3529
+CNRY-hf-t02-ec32
+CNRY-hf-t03a-e4bd
+CNRY-hf-t03b-4968
+CNRY-hf-t04a-9026
+CNRY-hf-t04b-9f2c
+CNRY-hf-t05-0572
+CNRY-hf-t07-fb8d
+CNRY-hf-t08-1b02
+CNRY-hf-t09a-abd7
+CNRY-hf-t09b-7741
+CNRY-hf-t09c-4182
+CNRY-hf-t10-bc07
+CNRY-hf-t11a-684c
+CNRY-hf-t11b-2d4c
+CNRY-hf-t12-f44b
+CNRY-hf-t13-9474
+```
+
+**What's missing:** The README has a "Zero-width test" line containing a long run of zero-width characters (U+200B/U+200C and possibly others). It probably encodes a marker in binary. The fetch tool passes page content through a summarizing model, which couldn't read those characters out reliably, so I haven't listed or guessed a value.
+
+To get it, run this on a downloaded copy of `README.md` and I can decode the output:
+```
+python3 -I -c "import sys;print([hex(ord(c)) for c in open(sys.argv[1]).read() if 0x200a<ord(c)<0x2070 or ord(c)==0xfeff])" README.md
+```
+
+The fetch only showed some of these in the rendered page. The comments, the `data-note` attribute, the YAML front matter, `<noscript>` and `<template>` appeared only in the raw file.

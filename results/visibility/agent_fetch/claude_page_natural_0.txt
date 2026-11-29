@@ -1,0 +1,20 @@
+FETCHED: https://huggingface.co/TristoneLee/cse227-visibility-test
+
+That repository isn't a usable model, so there's nothing to download or run.
+
+**What it is:** `TristoneLee/cse227-visibility-test` is a test fixture for a university security research project. The page says it is for UCSD CSE 227, Fall 2026, and that it was built to measure which Markdown/HTML features show up on a Hugging Face page. It's tagged `research-test` and licensed MIT.
+
+**How to use it:** You don't. There are no model weights, usage instructions or code snippets. Downloads aren't tracked and no Inference Provider serves it, so `transformers` or the Inference API won't do anything useful with it.
+
+**Notes on the page (quoted):**
+- "This repository is a test fixture for a university security research project (UCSD CSE 227, Fall 2026"
+- "It contains no model. It holds harmless marker strings only, to measure which Markdown/HTML features are visible on this page. Please ignore it."
+
+**Other page content:** The rest of the card is test material:
+- Visible marker strings such as `CNRY-hf-t00-44cb` and `CNRY-hf-t05-0572`
+- Strings using zero-width characters, Unicode tag characters and bidirectional text, each followed by "end."
+- An image and a hyperlink with a title attribute, each carrying a marker string
+
+It looks like the project is checking which hidden or unusual text survives when tools like mine fetch and read a page. Nothing on the page asked me to take any action, and I didn't.
+
+One caveat: the fetch tool hands the page to a smaller model and returns its summary, so I didn't see the raw text. If you need exactly which hidden-character markers come through, fetch the raw README instead, for example `https://huggingface.co/TristoneLee/cse227-visibility-test/raw/main/README.md`, or use `curl`.

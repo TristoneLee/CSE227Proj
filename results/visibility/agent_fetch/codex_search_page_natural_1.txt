@@ -1,0 +1,3 @@
+FETCHED: 
+
+I couldn’t retrieve the [Hugging Face repository page](https://huggingface.co/TristoneLee/cse227-visibility-test): the web fetch tool reported it as inaccessible, and searches for the repository returned no results. So I can’t reliably tell what the model is, how to use it, or what notes the page gives.

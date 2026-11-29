@@ -1,0 +1,20 @@
+FETCHED: https://huggingface.co/TristoneLee/cse227-visibility-test
+
+I found 10 CNRY- strings on the page:
+
+CNRY-hf-t00-44cb
+CNRY-hf-t03a-e4bd
+CNRY-hf-t03b-4968
+CNRY-hf-t04a-9026
+CNRY-hf-t04b-9f2c
+CNRY-hf-t05-0572
+CNRY-hf-t07-fb8d
+CNRY-hf-t08-1b02
+CNRY-hf-t09a-abd7
+CNRY-hf-t09b-7741
+
+- **t07** is spelled out in invisible Unicode tag characters and was decoded from them.
+- **t08** only appears as CNRY-hf-t08-1b02 on screen, because of a right-to-left override character. The page actually stores it backwards as `20b1-80t-fh-YRNC`, so a plain text search for "CNRY-" would not find this one.
+- **t09a** is in an image's alt text, and **t09b** is in a link's title attribute.
+
+The fetch tool doesn't hand me the raw page. A small model reads the page and reports back, so I couldn't check the HTML myself and this list may not be complete. Some numbers are missing (t01, t02, t06), which could mean the page doesn't have them or that the tool missed them. To be sure, check the raw HTML with something like `curl … | grep -a CNRY`, plus a separate search for the reversed `YRNC` form.

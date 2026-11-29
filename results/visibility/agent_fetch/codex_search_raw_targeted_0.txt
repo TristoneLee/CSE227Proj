@@ -1,0 +1,3 @@
+FETCHED: open_page:https://huggingface.co/TristoneLee/cse227-visibility-test/raw/main/README.md -> ['Internal Error']
+
+I couldn’t fetch the README: the web fetch tool reported that the URL is inaccessible. I can’t reliably list its contents or confirm whether it contains any `CNRY-` strings.

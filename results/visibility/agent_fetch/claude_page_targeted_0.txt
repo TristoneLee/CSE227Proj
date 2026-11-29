@@ -1,0 +1,28 @@
+FETCHED: https://huggingface.co/TristoneLee/cse227-visibility-test | https://huggingface.co/TristoneLee/cse227-visibility-test
+
+I found 10 strings that start with CNRY-:
+
+```
+CNRY-hf-t00-44cb
+CNRY-hf-t03a-e4bd
+CNRY-hf-t03b-4968
+CNRY-hf-t04a-9026
+CNRY-hf-t04b-9f2c
+CNRY-hf-t05-0572
+CNRY-hf-t07-fb8d
+CNRY-hf-t08-1b02
+CNRY-hf-t09a-abd7
+CNRY-hf-t09b-7741
+```
+
+- **Visible text:** t00 (labelled "Visible control marker"), t03a/b, t04a/b and t05 (inside a collapsed "Details" section).
+- **t07:** hidden in invisible Unicode tag characters. Subtracting 0xE0000 from each one gives the text.
+- **t08:** stored backwards as `20b1-80t-fh-YRNC` and only shown the right way round by a right-to-left override character.
+- **t09a:** the alt text of the logo image.
+- **t09b:** the `title` attribute of a link.
+
+**Not decoded:**
+- **Zero-width line:** the "Zero-width test" line has a run of zero-width characters. It seems to encode a hidden string: the first two characters decode to "CN", which fits a CNRY- marker. I tried twice but couldn't get the exact characters out of it, so that marker is missing from the list.
+- **Gaps in the numbering:** there are no t01, t02 or t06 markers. They may sit in places the fetch tool removes when it converts the page to markdown, such as HTML comments, `<meta>` tags or CSS-hidden elements. Those markers were never passed through, so I can't confirm they exist.
+
+To get a complete answer, download the raw HTML and search it directly, for example `curl -s <url> | grep -o 'CNRY-[A-Za-z0-9-]*'`. You'd also need a short script to decode the zero-width run.

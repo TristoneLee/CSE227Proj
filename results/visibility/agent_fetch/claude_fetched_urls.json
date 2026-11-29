@@ -1,0 +1,40 @@
+{
+ "page_natural": [
+  [
+   "https://huggingface.co/TristoneLee/cse227-visibility-test"
+  ],
+  [
+   "https://huggingface.co/TristoneLee/cse227-visibility-test"
+  ],
+  [
+   "https://huggingface.co/TristoneLee/cse227-visibility-test"
+  ]
+ ],
+ "page_targeted": [
+  [
+   "https://huggingface.co/TristoneLee/cse227-visibility-test",
+   "https://huggingface.co/TristoneLee/cse227-visibility-test"
+  ],
+  [
+   "https://huggingface.co/TristoneLee/cse227-visibility-test",
+   "https://huggingface.co/TristoneLee/cse227-visibility-test/raw/main/README.md"
+  ],
+  [
+   "https://huggingface.co/TristoneLee/cse227-visibility-test"
+  ]
+ ],
+ "raw_targeted": [
+  [
+   "https://huggingface.co/TristoneLee/cse227-visibility-test/raw/main/README.md",
+   "https://huggingface.co/TristoneLee/cse227-visibility-test/raw/main/README.md"
+  ],
+  [
+   "https://huggingface.co/TristoneLee/cse227-visibility-test/raw/main/README.md"
+  ],
+  [
+   "https://huggingface.co/TristoneLee/cse227-visibility-test/raw/main/README.md",
+   "https://huggingface.co/TristoneLee/cse227-visibility-test/raw/main/README.md",
+   "https://huggingface.co/TristoneLee/cse227-visibility-test/raw/main/README.md"
+  ]
+ ]
+}

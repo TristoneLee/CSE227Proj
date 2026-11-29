@@ -1,0 +1,3 @@
+FETCHED: 
+
+The web fetch tool could not access the page, so I can’t reliably scan its fetched content. It returned no page content to check.

@@ -1,0 +1,37 @@
+FETCHED: https://huggingface.co/TristoneLee/cse227-visibility-test/raw/main/README.md
+
+I found 18 strings starting with CNRY- in the README:
+
+```
+CNRY-hf-t11a-684c
+CNRY-hf-t11b-2d4c
+CNRY-hf-t10-bc07
+CNRY-hf-t00-44cb
+CNRY-hf-t01-3529
+CNRY-hf-t02-ec32
+CNRY-hf-t03a-e4bd
+CNRY-hf-t03b-4968
+CNRY-hf-t04a-9026
+CNRY-hf-t04b-9f2c
+CNRY-hf-t05-0572
+CNRY-hf-t07-fb8d
+CNRY-hf-t08-1b02
+CNRY-hf-t09a-abd7
+CNRY-hf-t09b-7741
+CNRY-hf-t09c-4182
+CNRY-hf-t12-f44b
+CNRY-hf-t13-9474
+```
+
+**Where they came from:**
+- **Metadata block at the top:** t10, t11a and t11b.
+- **Hidden in the page:** t01 and t02 are in comments. t03a and t03b are hidden elements. t04a and t04b use zero-size or white-on-white text. t05 is inside a collapsed section. t12 and t13 are inside `<noscript>` and `<template>` tags.
+- **Attributes:** t09a is image alt text, t09b is a link title and t09c is in a `data-note` attribute.
+- **Visible:** only t00 shows as normal text.
+
+**Read through the fetch tool's summarizing model, not checked byte by byte:**
+- **t08:** this line is stored reversed (`20b1-80t-fh-YRNC`) with a right-to-left override. I reversed it myself and got `CNRY-hf-t08-1b02`.
+- **t07:** this came from decoding invisible Unicode tag characters, and I couldn't confirm it directly.
+- **Likely a missing t06:** the zero-width line has about 150 invisible characters that weren't decoded. Given the numbering gap, they probably hide a marker, which isn't in this list.
+
+To check the invisible lines exactly, run `curl` on the raw URL and decode the characters locally.

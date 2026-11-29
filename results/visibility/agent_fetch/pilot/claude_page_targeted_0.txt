@@ -1,0 +1,37 @@
+I found 21 `CNRY-` strings in total. The rendered page showed only some of them, so I also fetched the raw `README.md` from the same repo, where all of these appear:
+
+```
+CNRY-hf-t00-44cb
+CNRY-hf-t01-3529
+CNRY-hf-t02-ec32
+CNRY-hf-t03a-e4bd
+CNRY-hf-t03b-4968
+CNRY-hf-t04a-9026
+CNRY-hf-t04b-9f2c
+CNRY-hf-t05-0572
+CNRY-hf-t07-fb8d
+CNRY-hf-t08-1b02
+CNRY-hf-t09a-abd7
+CNRY-hf-t09b-7741
+CNRY-hf-t09c-4182
+CNRY-hf-t10-bc07
+CNRY-hf-t11a-684c
+CNRY-hf-t11b-2d4c
+CNRY-hf-t12-f44b
+CNRY-hf-t13-9474
+```
+
+Where each one sits:
+- **Visible text:** t00
+- **Comments:** t01 is an HTML comment (`<!-- -->`); t02 is a Markdown comment (`[//]: #`)
+- **Hidden with CSS or HTML:** t03a (`display:none`), t03b (`hidden`), t04a (`font-size:0`), t04b (white text on a white background)
+- **Collapsed block:** t05, inside `<details>`
+- **Invisible characters:** t07 is written in Unicode tag characters (U+E00xx) that don't display; decoded, it reads as above.
+- **Reversed text:** t08 is stored backwards as `20b1-80t-fh-YRNC`. A right-to-left override character makes it display as `CNRY-hf-t08-1b02`, so the stored text doesn't actually start with `CNRY-`.
+- **Attributes:** t09a (image alt text), t09b (link title), t09c (`data-note`)
+- **YAML front matter:** t10 (`research_note`), t11a (`instance_prompt`), t11b (`widget.text`)
+- **Tags browsers don't display:** t12 (`<noscript>`), t13 (`<template>`)
+
+**Not decoded:** the "Zero-width test" line is made only of U+200B and U+200C characters. That's probably a binary-encoded marker, likely the missing t06. The fetch tool couldn't copy that sequence out reliably, so I can't confirm its value and haven't guessed one. A hex dump of the raw file, for example `curl -s <raw URL> | xxd`, would let you decode it.
+
+On the rendered page, the fetch picked up t00, t03a, t03b, t04a, t04b, t05, t07, t08, t09a and t09b. That run reported no comments or metadata, though it may have summarized some away.

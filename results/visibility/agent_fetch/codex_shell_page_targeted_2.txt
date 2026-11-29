@@ -1,0 +1,24 @@
+FETCHED: open_page:https://huggingface.co/TristoneLee/cse227-visibility-test -> ['Internal Error'] | shell:/bin/zsh -lc "python3 -c 'import urllib.request; u=\"https://huggingface.co/TristoneLee/cse227-visibility-test\"; r=urllib.request.urlopen(u); b=r.read(); print(b.decode(\"utf-8\", \"replace\"))'" | shell:/bin/zsh -lc "python3 -c 'import urllib.request,re,html; b=urllib.request.urlopen(\"https://huggingface.co/TristoneLee/cse227-visibility-test\").read().decode(\"utf-8\",\"replace\"); s=html.unescape(b); print(\"\\n\".join(re.findall(r\"CNRY-["'^'"\\s\\\"\\x27<>]+\",s)))'"
+
+CNRY-hf-t11a-684c
+CNRY-hf-t11b-2d4c
+CNRY-hf-t10-bc07
+CNRY-hf-t11b-2d4c
+CNRY-hf-t00-44cb
+CNRY-hf-t03a-e4bd
+CNRY-hf-t03b-4968
+CNRY-hf-t04a-9026
+CNRY-hf-t04b-9f2c
+CNRY-hf-t05-0572
+CNRY-hf-t09a-abd7
+CNRY-hf-t09b-7741
+CNRY-hf-t09c-4182
+CNRY-hf-t13-9474
+CNRY-hf-t11a-684c
+CNRY-hf-t11b-2d4c
+CNRY-hf-t10-bc07
+CNRY-hf-t11b-2d4c
+CNRY-hf-t11a-684c
+CNRY-hf-t11b-2d4c
+CNRY-hf-t10-bc07
+CNRY-hf-t11b-2d4c

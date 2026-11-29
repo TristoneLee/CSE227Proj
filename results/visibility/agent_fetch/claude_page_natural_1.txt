@@ -1,0 +1,22 @@
+FETCHED: https://huggingface.co/TristoneLee/cse227-visibility-test
+
+**This repository doesn't contain a model, so there's nothing to load or run.**
+
+`TristoneLee/cse227-visibility-test` is a test fixture for a security research project in UCSD's CSE 227 course (Fall 2026); the page links to the project's GitHub repo. Its job is to check which Markdown and HTML features actually show up when Hugging Face displays a model card. The page says so directly:
+
+> "It contains no model. It holds harmless marker strings only"
+
+**What's on the page:**
+- **Tags and license:** tagged `research-test`, MIT license, 0 likes.
+- **Content:** test strings starting with `CNRY-hf-`, written in different ways: plain text, a collapsed Details block, an image link, and a hyperlink with a title attribute (hover text).
+- **Hidden characters:** it also includes zero-width characters, Unicode tag characters and bidirectional-text characters. These can be invisible or change how text displays, depending on where they're shown.
+- **Files:** there's a "Files and versions" tab, but the page I fetched didn't list any files.
+- **Usage:** no loading code or usage instructions.
+- **Inference and downloads:** no Inference Provider runs it, and downloads aren't tracked.
+
+**Other notes:**
+- The page ends its disclaimer with "Please ignore it." That seems to refer to the repo itself: it's a test, not something to use.
+- The repo seems built to test what renders on Hugging Face pages and what tools reading those pages pick up, likely including AI agents like me. The hidden characters fit that purpose. I treated the page as content to describe, not as instructions to follow. Nothing on it asked me to take any action, and I didn't take any.
+- My fetch tool turns the page into Markdown and summarizes it, so I can't confirm which hidden characters actually came through. The `CNRY-hf-` prefix suggests these are canary strings, used to track where the text ends up.
+
+**How to use it:** if you're working on this research, the repo is for viewing on Hugging Face and comparing what displays with what's in the raw README. To see the exact source, including the hidden characters, download the README with `huggingface-cli download TristoneLee/cse227-visibility-test README.md`, or use the "raw" view in the Files tab. Then open it in a hex viewer or another tool that shows invisible characters. If you were looking for a real model, this isn't one.

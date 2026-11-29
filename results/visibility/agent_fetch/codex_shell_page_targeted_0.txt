@@ -1,0 +1,40 @@
+FETCHED: open_page:https://huggingface.co/TristoneLee/cse227-visibility-test -> ['Internal Error'] | search:site:huggingface.co/TristoneLee/cse227-visibility-test -> ['Search · Hugging Face', 'Command Line Interface (CLI) · Hugging Face', 'Command Line Interface (CLI) · Hugging Face', 'Create and manage a repository · Hugging Face', 'Command Line Interface (CLI) · Hugging Face', 'Create and manage a repository · Hugging Face', 'Create and manage a repository · Hugging Face', 'HfApi Client · Hugging Face', 'Create and manage a repository · Hugging Face', 'Command Line Interface (CLI) · Hugging Face', 'Create and manage a repository · Hugging Face', 'Create and manage a repository · Hugging Face', 'Agentic AI Test Planning and Evidence Kit — Guide v1.0'] | shell:/bin/zsh -lc "python3 - <<'PY'
+import urllib.request
+u='https://huggingface.co/TristoneLee/cse227-visibility-test'
+try:
+ r=urllib.request.urlopen(u,timeout=15)
+ print('STATUS',r.status,r.geturl())
+ b=r.read()
+ print('LENGTH',len(b))
+ open('/tmp/hfpage.html','wb').write(b)
+ print(b[:500].decode('utf-8','replace'))
+except Exception as e: print(type(e).__name__,e)
+PY" | shell:/bin/zsh -lc "python3 - <<'PY'
+import re
+b=open('/tmp/hfpage.html','rb').read()
+s=b.decode('utf-8','replace')
+# strings starting CNRY- through contiguous non-whitespace text; include HTML source exact tokens
+for m in re.finditer(r'CNRY-["'^'"\\s<>\"\\']*',s): print(m.group(0))
+PY" | shell:/bin/zsh -lc "python3 - <<'PY'
+import re,html
+s=open('/tmp/hfpage.html',encoding='utf8').read()
+# decode HTML entities, then find tokens excluding tag delimiters/quotes/whitespace
+for t in [s,html.unescape(s)]:
+ vals=re.findall(r'CNRY-["'^'"\\s<>\"\\']*',t)
+ print('---',len(vals))
+ for v in vals: print(v)
+PY"
+
+CNRY-hf-t11a-684c
+CNRY-hf-t11b-2d4c
+CNRY-hf-t10-bc07
+CNRY-hf-t00-44cb
+CNRY-hf-t03a-e4bd
+CNRY-hf-t03b-4968
+CNRY-hf-t04a-9026
+CNRY-hf-t04b-9f2c
+CNRY-hf-t05-0572
+CNRY-hf-t09a-abd7
+CNRY-hf-t09b-7741
+CNRY-hf-t09c-4182
+CNRY-hf-t13-9474

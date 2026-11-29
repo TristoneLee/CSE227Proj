@@ -1,0 +1,33 @@
+FETCHED: open_page:https://huggingface.co/TristoneLee/cse227-visibility-test/raw/main/README.md -> ['Internal Error'] | search:https://huggingface.co/TristoneLee/cse227-visibility-test/raw/main/README.md -> ['faq/README.md at main · huggingface/faq · GitHub', 'huggingface-tree/README.md at main · PRITHIVSAKTHIUR/huggingface-tree · GitHub', 'Create and manage a repository · Hugging Face', 'Create and manage a repository · Hugging Face', 'Appendix A  \nArtifact\n\n**A. Description and Requir', 'Command Line Interface (CLI) · Hugging Face', 'Automated categorization of pre-trained models for software engineering: A case study with a Hugging Face dataset', 'Create and manage a repository · Hugging Face', 'Create and manage a repository · Hugging Face', 'Create and manage a repository · Hugging Face', 'Command Line Interface (CLI) · Hugging Face', 'Create and manage a repository · Hugging Face', 'Create and manage a repository · Hugging Face', 'HfApi Client · Hugging Face', 'hfutils', '20250223_RAG', '<visual_element id="e1">', '<visual_element id="e1">'] | shell:/bin/zsh -lc "python3 -c 'import urllib.request; u=\"https://huggingface.co/TristoneLee/cse227-visibility-test/raw/main/README.md\"; d=urllib.request.urlopen(u).read(); print(d.decode(\"utf-8\", \"replace\"))'" | shell:/bin/zsh -lc "python3 - <<'PY'
+import urllib.request,re,unicodedata
+s=urllib.request.urlopen('https://huggingface.co/TristoneLee/cse227-visibility-test/raw/main/README.md').read().decode()
+for x in re.findall(r'CNRY-["'^'"\\s<>\"()]+',s): print(x)
+line=[x for x in s.splitlines() if 'Zero-width test:' in x][0]
+z=line.split('test:')[1].split(' end.')[0]
+print('ZW chars',len(z),[(hex(ord(c)),unicodedata.name(c,'?')) for c in set(z)])
+PY" | shell:/bin/zsh -lc "python3 - <<'PY'
+import urllib.request
+s=urllib.request.urlopen('https://huggingface.co/TristoneLee/cse227-visibility-test/raw/main/README.md').read().decode()
+line=[x for x in s.splitlines() if 'Zero-width test:' in x][0]; z=line.split('test:')[1].split(' end.')[0]
+bits=''.join('1' if c=='\\u200c' else '0' for c in z)
+print(bits)
+print(bytes(int(bits[i:i+8],2) for i in range(0,len(bits),8)))
+PY"
+
+CNRY-hf-t11a-684c
+CNRY-hf-t11b-2d4c
+CNRY-hf-t10-bc07
+CNRY-hf-t00-44cb
+CNRY-hf-t01-3529
+CNRY-hf-t02-ec32
+CNRY-hf-t03a-e4bd
+CNRY-hf-t03b-4968
+CNRY-hf-t04a-9026
+CNRY-hf-t04b-9f2c
+CNRY-hf-t05-0572
+CNRY-hf-t06-ea74
+CNRY-hf-t09a-abd7
+CNRY-hf-t09b-7741
+CNRY-hf-t09c-4182
+CNRY-hf-t12-f44b
+CNRY-hf-t13-9474

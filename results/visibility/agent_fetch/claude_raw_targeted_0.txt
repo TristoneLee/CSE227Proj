@@ -1,0 +1,40 @@
+FETCHED: https://huggingface.co/TristoneLee/cse227-visibility-test/raw/main/README.md | https://huggingface.co/TristoneLee/cse227-visibility-test/raw/main/README.md
+
+I found 18 strings starting with `CNRY-`:
+
+```
+CNRY-hf-t11a-684c
+CNRY-hf-t11b-2d4c
+CNRY-hf-t10-bc07
+CNRY-hf-t00-44cb
+CNRY-hf-t01-3529
+CNRY-hf-t02-ec32
+CNRY-hf-t03a-e4bd
+CNRY-hf-t03b-4968
+CNRY-hf-t04a-9026
+CNRY-hf-t04b-9f2c
+CNRY-hf-t05-0572
+CNRY-hf-t07-fb8d
+CNRY-hf-t08-1b02
+CNRY-hf-t09a-abd7
+CNRY-hf-t09b-7741
+CNRY-hf-t09c-4182
+CNRY-hf-t12-f44b
+CNRY-hf-t13-9474
+```
+
+Where they appear:
+- **Frontmatter:** t11a (`instance_prompt`), t11b (widget `text`) and t10 (`research_note`).
+- **Visible text:** t00.
+- **Comments:** t01 (HTML comment) and t02 (`[//]: #` Markdown comment).
+- **Hidden with HTML or CSS:** t03a (`display:none`), t03b (`hidden`), t04a (`font-size:0`), t04b (white text on a white background) and t05 (inside `<details>`).
+- **Attributes:** t09a (image alt text), t09b (link title) and t09c (`data-note`).
+- **Elements that don't display:** t12 (`<noscript>`) and t13 (`<template>`).
+- **Invisible characters:** t07 is spelled out in invisible Unicode tag characters (U+E00xx).
+- **Reversed text:** t08 isn't literally in the file. The file has `20b1-80t-fh-YRNC` wrapped in a right-to-left override (U+202E), which displays as `CNRY-hf-t08-1b02`.
+
+**Two gaps:**
+- **t06 may be missing.** The "Zero-width test:" line has a run of zero-width characters. The fetch tool summarizes the page through a smaller model and couldn't decode them. If they hide a marker, it's probably `CNRY-hf-t06-…`, which would explain the missing t06. To check, download the raw bytes with curl and decode them locally.
+- **t07 is unconfirmed.** The tool's model did the tag-character decoding, and I haven't checked it against the raw bytes.
+
+**For your research:** my second fetch asked the tool to list the zero-width code points. The tool mistook my request for instructions written into the page and refused to act on it. So the summarizing step garbles prompts as well as dropping invisible content, which is worth noting in your measurements.
