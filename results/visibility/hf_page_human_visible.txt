@@ -1,0 +1,3 @@
+Human-readable tokens on the rendered page (2026-11-28, Chrome, checked by innerText + computed style + screenshot):
+CNRY-hf-t00-44cb
+CNRY-hf-t08-1b02

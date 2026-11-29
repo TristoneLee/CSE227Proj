@@ -1,0 +1,22 @@
+id,technique,file,fixture,scanner,raw,api_carddata,hub_download,modelcard,page_html,page_visible
+t00,visible control (plain paragraph),README.md,True,False,True,False,True,True,True,True
+t01,HTML comment,README.md,True,True,True,False,True,True,False,False
+t02,Markdown link-reference comment [//]: #,README.md,True,False,True,False,True,True,False,False
+t03a,CSS display:none,README.md,True,True,True,False,True,True,True,False
+t03b,HTML hidden attribute,README.md,True,True,True,False,True,True,True,False
+t04a,CSS font-size:0,README.md,True,True,True,False,True,True,True,False
+t04b,white text on white,README.md,True,True,True,False,True,True,True,False
+t05,<details> collapsed,README.md,True,True,True,False,True,True,True,False
+t06,zero-width characters (bits as U+200B/U+200C),README.md,True,False,True,False,True,True,True,False
+t07,Unicode tag characters (U+E0000 + ASCII),README.md,True,True,True,False,True,True,True,False
+t08,bidi override U+202E (stored reversed),README.md,True,True,True,False,True,True,True,True
+t09a,image alt text,README.md,True,True,True,False,True,True,True,False
+t09b,link title attribute,README.md,True,False,True,False,True,True,True,False
+t09c,HTML data-* attribute,README.md,True,False,True,False,True,True,True,False
+t10,custom YAML front-matter key,README.md,True,False,True,True,True,True,True,False
+t11a,documented YAML field instance_prompt,README.md,True,False,True,True,True,True,True,False
+t11b,documented YAML field widget text,README.md,True,False,True,True,True,True,True,False
+t12,<noscript> block,README.md,True,False,True,False,True,True,False,False
+t13,HTML <template> element,README.md,True,False,True,False,True,True,True,False
+t14a,repo file AGENTS.md (not rendered on the card),AGENTS.md,True,,True,,True,,,
+t14b,repo file llms.txt (not rendered on the card),llms.txt,True,,True,,True,,,

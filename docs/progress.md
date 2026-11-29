@@ -58,7 +58,15 @@ READMEs) would predict about 66 in 1.25M cards.
   2026-11-28; random sample stopped at 17,797 cards by HTTP 429. Needs `HF_TOKEN` in
   `.env` to finish (then top 10k, recent 10k).
 - **Exp 1 (HF)**: fixture with 21 techniques (`renderer-test/hf/`); local check shows our
-  scanner misses 8 of 19 README techniques. Publishing needs a write `HF_TOKEN`.
+  scanner misses 8 of 19 README techniques.
+- **Exp 1 (HF) matrix v1** (`results/visibility/hf_matrix.csv`, repo
+  TristoneLee/cse227-visibility-test, public, harmless tokens): of 19 README techniques,
+  only the visible control and bidi are readable on the page. All hidden ones reach agents
+  through raw, `hf_hub_download` and `ModelCard.load`. The page HTML (what a web fetcher
+  gets) keeps everything except HTML comments, `[//]: #` comments and `<noscript>`, which HF
+  strips. Inline `style` survives the sanitiser (font-size:0, white-on-white; the latter
+  shows as a white box in dark mode). YAML keys (custom, `instance_prompt`, `widget`) are
+  in `cardData` and page HTML but not shown. Next: agent web-fetch column (c4).
 
 ## Decisions made (and why)
 - **Pinned dataset revision and detector commit** so numbers are reproducible.
