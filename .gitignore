@@ -26,3 +26,5 @@ results/visibility/agent_fetch/*.txt
 # Gemini CLI runtime files (chat history may hold fixture text)
 agent-test/gemini_home/.gemini/*
 !agent-test/gemini_home/.gemini/settings.json
+# Card IDs flagged by a rough regex screen: only for local hand review, not for publishing
+results/**/exposure_directive_ids.csv

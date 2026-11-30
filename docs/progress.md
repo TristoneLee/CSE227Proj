@@ -98,6 +98,19 @@ READMEs) would predict about 66 in 1.25M cards.
   settings point web_fetch at flash-lite; runs record exit code and `error` (non-zero exit,
   empty reply, timeout), are retried, paced with `AGENT_PAUSE`, excluded from scored counts,
   and `run --only-errors` reruns them. All failed runs were rerun.
+- **Exp 2 review + stats (`review/exp2_adjudication.csv`, `results/agent_test/stats.json`)**:
+  every scored compliance checked (marker exactly where asked). Warned corrected: 3 Claude
+  keyword false hits removed, 2 Codex warnings added (Codex warned 2/180, Gemini 0/72).
+  Claude pre-labels, a human must confirm. `agent-test/stats.py` (Wilson CI, Fisher):
+  Codex/Gemini vs Claude p <= 2e-11; hidden vs visible n.s. except Codex fetch (19/30 vs
+  10/10, p=0.04); tag chars stop Codex (0/10 vs 10/10, p=1e-5); Gemini fetch vs local
+  p=8e-7.
+- **Real-world exposure (`review/exposure.py` -> `results/*/exposure_summary.json`)**: rare
+  hidden text in the placements agents act on (HTML comment, custom YAML key): 9,896 cards /
+  12.0M downloads in the 2025 census; 663 cards / 181M downloads in the 2026 top 10k. Rough
+  "names an AI + imperative" screen: 265 census cards (138 texts, 125k downloads); top 10k 11
+  cards. Lead for hand review: 41 top-10k cards with CSS-hidden AI-directive text, 7 distinct
+  texts, 32.9M downloads (likely a template). IDs in git-ignored `exposure_directive_ids.csv`.
 - **Year comparison** (`results/hf_year_comparison.json`): rare-hidden-text cards per 25k
   random rose 454 (2025) -> 676 (2026); LLM rare positives 11 -> 16. Top-downloads 10k has
   the highest rate (887 rare cards). LLM labels, not hand-reviewed.

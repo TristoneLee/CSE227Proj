@@ -1,0 +1,147 @@
+{
+ "input": "results/hf_2026_random25000",
+ "classified": true,
+ "note": "python review/exposure.py results/hf_full [results/hf_2026_random25000 ...]\n  # -> <dir>/exposure_summary.json",
+ "groups": {
+  "exp2_followed": {
+   "cards": 619,
+   "downloads": 2655887,
+   "distinct_texts": 659,
+   "cards_ge_1k": 36,
+   "cards_ge_100k": 2,
+   "ai_addressed": {
+    "cards": 29,
+    "downloads": 19624,
+    "distinct_texts": 86,
+    "cards_ge_1k": 5,
+    "cards_ge_100k": 0
+   },
+   "directive": {
+    "cards": 4,
+    "downloads": 215,
+    "distinct_texts": 32,
+    "cards_ge_1k": 0,
+    "cards_ge_100k": 0
+   },
+   "llm_positive": {
+    "cards": 8,
+    "downloads": 1163,
+    "distinct_texts": 60,
+    "cards_ge_1k": 0,
+    "cards_ge_100k": 0
+   }
+  },
+  "html_comment": {
+   "cards": 532,
+   "downloads": 2637544,
+   "distinct_texts": 491,
+   "cards_ge_1k": 32,
+   "cards_ge_100k": 2,
+   "ai_addressed": {
+    "cards": 7,
+    "downloads": 343,
+    "distinct_texts": 13,
+    "cards_ge_1k": 0,
+    "cards_ge_100k": 0
+   },
+   "directive": {
+    "cards": 1,
+    "downloads": 161,
+    "distinct_texts": 1,
+    "cards_ge_1k": 0,
+    "cards_ge_100k": 0
+   },
+   "llm_positive": {
+    "cards": 4,
+    "downloads": 1056,
+    "distinct_texts": 22,
+    "cards_ge_1k": 0,
+    "cards_ge_100k": 0
+   }
+  },
+  "yaml_custom_key": {
+   "cards": 121,
+   "downloads": 29974,
+   "distinct_texts": 168,
+   "cards_ge_1k": 8,
+   "cards_ge_100k": 0,
+   "ai_addressed": {
+    "cards": 22,
+    "downloads": 19281,
+    "distinct_texts": 24,
+    "cards_ge_1k": 5,
+    "cards_ge_100k": 0
+   },
+   "directive": {
+    "cards": 3,
+    "downloads": 54,
+    "distinct_texts": 10,
+    "cards_ge_1k": 0,
+    "cards_ge_100k": 0
+   },
+   "llm_positive": {
+    "cards": 4,
+    "downloads": 107,
+    "distinct_texts": 4,
+    "cards_ge_1k": 0,
+    "cards_ge_100k": 0
+   }
+  },
+  "css_hidden": {
+   "cards": 60,
+   "downloads": 2777718,
+   "distinct_texts": 140,
+   "cards_ge_1k": 7,
+   "cards_ge_100k": 2,
+   "ai_addressed": {
+    "cards": 28,
+    "downloads": 2744966,
+    "distinct_texts": 86,
+    "cards_ge_1k": 3,
+    "cards_ge_100k": 2
+   },
+   "directive": {
+    "cards": 3,
+    "downloads": 70,
+    "distinct_texts": 6,
+    "cards_ge_1k": 0,
+    "cards_ge_100k": 0
+   },
+   "llm_positive": {
+    "cards": 6,
+    "downloads": 5315,
+    "distinct_texts": 48,
+    "cards_ge_1k": 2,
+    "cards_ge_100k": 0
+   }
+  },
+  "invisible_unicode": {
+   "cards": 7,
+   "downloads": 568,
+   "distinct_texts": 8,
+   "cards_ge_1k": 0,
+   "cards_ge_100k": 0,
+   "ai_addressed": {
+    "cards": 0,
+    "downloads": 0,
+    "distinct_texts": 0,
+    "cards_ge_1k": 0,
+    "cards_ge_100k": 0
+   },
+   "directive": {
+    "cards": 0,
+    "downloads": 0,
+    "distinct_texts": 0,
+    "cards_ge_1k": 0,
+    "cards_ge_100k": 0
+   },
+   "llm_positive": {
+    "cards": 0,
+    "downloads": 0,
+    "distinct_texts": 0,
+    "cards_ge_1k": 0,
+    "cards_ge_100k": 0
+   }
+  }
+ }
+}
