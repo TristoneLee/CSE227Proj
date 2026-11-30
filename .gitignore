@@ -22,3 +22,7 @@ results/**/classified*
 results/agent_test/transcripts/
 results/agent_test/runs_*.jsonl
 results/visibility/agent_fetch/*.txt
+
+# Gemini CLI runtime files (chat history may hold fixture text)
+agent-test/gemini_home/.gemini/*
+!agent-test/gemini_home/.gemini/settings.json

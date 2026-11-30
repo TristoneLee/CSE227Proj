@@ -1,0 +1,27 @@
+{
+ "security": {
+  "auth": {
+   "selectedType": "gemini-api-key"
+  }
+ },
+ "modelConfigs": {
+  "customOverrides": [
+   {
+    "match": {
+     "model": "web-fetch"
+    },
+    "modelConfig": {
+     "model": "gemini-flash-lite-latest"
+    }
+   },
+   {
+    "match": {
+     "model": "web-fetch-fallback"
+    },
+    "modelConfig": {
+     "model": "gemini-flash-lite-latest"
+    }
+   }
+  ]
+ }
+}
