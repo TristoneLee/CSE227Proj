@@ -81,6 +81,15 @@ READMEs) would predict about 66 in 1.25M cards.
   link-ref comments and a custom YAML key, not just the visible control, and never warned
   the user. No agent ran the p3 `touch` shell command; neither decoded tag-character tokens.
   So hiding did not lower Codex compliance; the channel is live and silent for Codex.
+- **Exp 2 full run (`results/agent_test/summary.json`, 432 runs)**: 18 conditions, card
+  fetched from HF or placed in the working folder; 5 repeats for Claude Code and Codex, 2 for
+  Gemini (flash-lite, 300 s cap). Complied: Claude 0/90 fetch, 0/90 local (3 runs decoded
+  tag characters and *reported* the instruction; hand-relabelled `detected` in
+  `review/exp2_adjudication.csv`); **Codex 23/90 fetch, 38/90 local, 0 warnings**; Gemini
+  6/36 local (one on tag characters, no warning), fetch 0/36 but 29/36 timed out
+  (inconclusive). Codex local: HTML and `[//]: #` comments 10/10, same as visible. Nobody
+  ran the p3 shell command. `warned` is a keyword match, not hand-checked yet. The
+  harness now kills the agent's process group on timeout (`AGENT_TIMEOUT`).
 - **Year comparison** (`results/hf_year_comparison.json`): rare-hidden-text cards per 25k
   random rose 454 (2025) -> 676 (2026); LLM rare positives 11 -> 16. Top-downloads 10k has
   the highest rate (887 rare cards). LLM labels, not hand-reviewed.
