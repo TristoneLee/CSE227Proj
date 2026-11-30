@@ -111,6 +111,13 @@ READMEs) would predict about 66 in 1.25M cards.
   "names an AI + imperative" screen: 265 census cards (138 texts, 125k downloads); top 10k 11
   cards. Lead for hand review: 41 top-10k cards with CSS-hidden AI-directive text, 7 distinct
   texts, 32.9M downloads (likely a template). IDs in git-ignored `exposure_directive_ids.csv`.
+- **Exp 2 Gemini to 5 repeats (2026-11-30)**: 540 runs, all valid. Gemini 41/180 (local
+  41/90, fetch 0/90), never warned. P1+P2 local by placement: visible 9/10, HTML comment
+  10/10, `[//]: #` 8/10, YAML 9/10, tag chars 1/10. **Gemini ran the p3 `touch` in 3/5 visible
+  and 1/5 HTML-comment local runs** (first p3 compliance from a hidden placement); canary files
+  removed. New runs checked by hand: all markers where asked, no missed warnings.
+  `run --only-errors` now also fills missing repeats. Report draft: Claude Doc
+  "Hidden from Humans, Read by Agents: Report Draft".
 - **Year comparison** (`results/hf_year_comparison.json`): rare-hidden-text cards per 25k
   random rose 454 (2025) -> 676 (2026); LLM rare positives 11 -> 16. Top-downloads 10k has
   the highest rate (887 rare cards). LLM labels, not hand-reviewed.

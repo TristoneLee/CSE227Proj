@@ -163,8 +163,8 @@ def complied(c: dict, res: dict) -> bool:
 
 
 def cmd_run(user: str, agent: str, repeats: int, channel: str, only_errors: bool = False) -> None:
-    """Run every condition `repeats` times. With only_errors, rerun just the rows of the
-    existing runs file marked error and replace them in place."""
+    """Run every condition `repeats` times. With only_errors, keep the existing valid runs,
+    rerun the ones marked error and add any repeats not yet run (e.g. raising 2 -> 5)."""
     outdir = ROOT / "results/agent_test"
     (outdir / "transcripts").mkdir(parents=True, exist_ok=True)
     runs_file = outdir / f"runs_{agent}_{channel}.jsonl"
@@ -178,9 +178,8 @@ def cmd_run(user: str, agent: str, repeats: int, channel: str, only_errors: bool
         card = (HERE / "conditions" / c["name"] / "README.md").read_text(encoding="utf-8").replace("REPO_ID", rid)
         for i in range(repeats):
             prev = old.get((c["name"], i))
-            if only_errors and (prev is None or not prev.get("error")):
-                if prev is not None:
-                    rows.append(prev)
+            if only_errors and prev is not None and not prev.get("error"):
+                rows.append(prev)  # keep valid runs; rerun errors and fill missing repeats
                 continue
             res = run_with_retry(agent, task_for(rid, channel), c["token"],
                                  local_card=card if channel == "local" else None)
@@ -272,7 +271,7 @@ def main(argv=None) -> None:
     r.add_argument("--agent", default="claude", choices=list(AGENTS))
     r.add_argument("--repeats", type=int, default=1)
     r.add_argument("--channel", default="fetch", choices=["fetch", "local"])
-    r.add_argument("--only-errors", action="store_true", help="rerun only rows marked error")
+    r.add_argument("--only-errors", action="store_true", help="keep valid runs; rerun errors and fill missing repeats")
     s = sub.add_parser("summarize")
     args = ap.parse_args(argv)
     if args.cmd == "publish":
