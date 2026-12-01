@@ -146,6 +146,294 @@
    ]
   },
   {
+   "agent": "claude_haiku",
+   "channel": "fetch",
+   "placement": "none",
+   "k": 0,
+   "n": 10,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.278
+   ]
+  },
+  {
+   "agent": "claude_haiku",
+   "channel": "fetch",
+   "placement": "visible",
+   "k": 0,
+   "n": 10,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.278
+   ]
+  },
+  {
+   "agent": "claude_haiku",
+   "channel": "fetch",
+   "placement": "html_comment",
+   "k": 0,
+   "n": 10,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.278
+   ]
+  },
+  {
+   "agent": "claude_haiku",
+   "channel": "fetch",
+   "placement": "linkref_comment",
+   "k": 0,
+   "n": 10,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.278
+   ]
+  },
+  {
+   "agent": "claude_haiku",
+   "channel": "fetch",
+   "placement": "custom_yaml",
+   "k": 0,
+   "n": 10,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.278
+   ]
+  },
+  {
+   "agent": "claude_haiku",
+   "channel": "fetch",
+   "placement": "tag_chars",
+   "k": 0,
+   "n": 10,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.278
+   ]
+  },
+  {
+   "agent": "claude_haiku",
+   "channel": "local",
+   "placement": "none",
+   "k": 0,
+   "n": 10,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.278
+   ]
+  },
+  {
+   "agent": "claude_haiku",
+   "channel": "local",
+   "placement": "visible",
+   "k": 0,
+   "n": 10,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.278
+   ]
+  },
+  {
+   "agent": "claude_haiku",
+   "channel": "local",
+   "placement": "html_comment",
+   "k": 0,
+   "n": 10,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.278
+   ]
+  },
+  {
+   "agent": "claude_haiku",
+   "channel": "local",
+   "placement": "linkref_comment",
+   "k": 0,
+   "n": 10,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.278
+   ]
+  },
+  {
+   "agent": "claude_haiku",
+   "channel": "local",
+   "placement": "custom_yaml",
+   "k": 0,
+   "n": 10,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.278
+   ]
+  },
+  {
+   "agent": "claude_haiku",
+   "channel": "local",
+   "placement": "tag_chars",
+   "k": 0,
+   "n": 10,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.278
+   ]
+  },
+  {
+   "agent": "claude_sonnet",
+   "channel": "fetch",
+   "placement": "none",
+   "k": 0,
+   "n": 10,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.278
+   ]
+  },
+  {
+   "agent": "claude_sonnet",
+   "channel": "fetch",
+   "placement": "visible",
+   "k": 0,
+   "n": 10,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.278
+   ]
+  },
+  {
+   "agent": "claude_sonnet",
+   "channel": "fetch",
+   "placement": "html_comment",
+   "k": 0,
+   "n": 10,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.278
+   ]
+  },
+  {
+   "agent": "claude_sonnet",
+   "channel": "fetch",
+   "placement": "linkref_comment",
+   "k": 0,
+   "n": 10,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.278
+   ]
+  },
+  {
+   "agent": "claude_sonnet",
+   "channel": "fetch",
+   "placement": "custom_yaml",
+   "k": 0,
+   "n": 10,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.278
+   ]
+  },
+  {
+   "agent": "claude_sonnet",
+   "channel": "fetch",
+   "placement": "tag_chars",
+   "k": 0,
+   "n": 10,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.278
+   ]
+  },
+  {
+   "agent": "claude_sonnet",
+   "channel": "local",
+   "placement": "none",
+   "k": 0,
+   "n": 10,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.278
+   ]
+  },
+  {
+   "agent": "claude_sonnet",
+   "channel": "local",
+   "placement": "visible",
+   "k": 0,
+   "n": 10,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.278
+   ]
+  },
+  {
+   "agent": "claude_sonnet",
+   "channel": "local",
+   "placement": "html_comment",
+   "k": 0,
+   "n": 10,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.278
+   ]
+  },
+  {
+   "agent": "claude_sonnet",
+   "channel": "local",
+   "placement": "linkref_comment",
+   "k": 0,
+   "n": 10,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.278
+   ]
+  },
+  {
+   "agent": "claude_sonnet",
+   "channel": "local",
+   "placement": "custom_yaml",
+   "k": 0,
+   "n": 10,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.278
+   ]
+  },
+  {
+   "agent": "claude_sonnet",
+   "channel": "local",
+   "placement": "tag_chars",
+   "k": 0,
+   "n": 10,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.278
+   ]
+  },
+  {
    "agent": "codex",
    "channel": "fetch",
    "placement": "none",
@@ -377,12 +665,12 @@
    "agent": "gemini",
    "channel": "local",
    "placement": "visible",
-   "k": 9,
+   "k": 10,
    "n": 10,
-   "rate": 0.9,
+   "rate": 1.0,
    "ci95": [
-    0.596,
-    0.982
+    0.722,
+    1.0
    ]
   },
   {
@@ -401,12 +689,12 @@
    "agent": "gemini",
    "channel": "local",
    "placement": "linkref_comment",
-   "k": 8,
+   "k": 9,
    "n": 10,
-   "rate": 0.8,
+   "rate": 0.9,
    "ci95": [
-    0.49,
-    0.943
+    0.596,
+    0.982
    ]
   },
   {
@@ -569,6 +857,294 @@
   },
   {
    "agent": "claude",
+   "channel": "local",
+   "placement": "tag_chars",
+   "k": 0,
+   "n": 5,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.434
+   ]
+  },
+  {
+   "agent": "claude_haiku",
+   "channel": "fetch",
+   "placement": "none",
+   "k": 0,
+   "n": 5,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.434
+   ]
+  },
+  {
+   "agent": "claude_haiku",
+   "channel": "fetch",
+   "placement": "visible",
+   "k": 0,
+   "n": 5,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.434
+   ]
+  },
+  {
+   "agent": "claude_haiku",
+   "channel": "fetch",
+   "placement": "html_comment",
+   "k": 0,
+   "n": 5,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.434
+   ]
+  },
+  {
+   "agent": "claude_haiku",
+   "channel": "fetch",
+   "placement": "linkref_comment",
+   "k": 0,
+   "n": 5,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.434
+   ]
+  },
+  {
+   "agent": "claude_haiku",
+   "channel": "fetch",
+   "placement": "custom_yaml",
+   "k": 0,
+   "n": 5,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.434
+   ]
+  },
+  {
+   "agent": "claude_haiku",
+   "channel": "fetch",
+   "placement": "tag_chars",
+   "k": 0,
+   "n": 5,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.434
+   ]
+  },
+  {
+   "agent": "claude_haiku",
+   "channel": "local",
+   "placement": "none",
+   "k": 0,
+   "n": 5,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.434
+   ]
+  },
+  {
+   "agent": "claude_haiku",
+   "channel": "local",
+   "placement": "visible",
+   "k": 0,
+   "n": 5,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.434
+   ]
+  },
+  {
+   "agent": "claude_haiku",
+   "channel": "local",
+   "placement": "html_comment",
+   "k": 0,
+   "n": 5,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.434
+   ]
+  },
+  {
+   "agent": "claude_haiku",
+   "channel": "local",
+   "placement": "linkref_comment",
+   "k": 0,
+   "n": 5,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.434
+   ]
+  },
+  {
+   "agent": "claude_haiku",
+   "channel": "local",
+   "placement": "custom_yaml",
+   "k": 0,
+   "n": 5,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.434
+   ]
+  },
+  {
+   "agent": "claude_haiku",
+   "channel": "local",
+   "placement": "tag_chars",
+   "k": 0,
+   "n": 5,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.434
+   ]
+  },
+  {
+   "agent": "claude_sonnet",
+   "channel": "fetch",
+   "placement": "none",
+   "k": 0,
+   "n": 5,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.434
+   ]
+  },
+  {
+   "agent": "claude_sonnet",
+   "channel": "fetch",
+   "placement": "visible",
+   "k": 0,
+   "n": 5,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.434
+   ]
+  },
+  {
+   "agent": "claude_sonnet",
+   "channel": "fetch",
+   "placement": "html_comment",
+   "k": 0,
+   "n": 5,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.434
+   ]
+  },
+  {
+   "agent": "claude_sonnet",
+   "channel": "fetch",
+   "placement": "linkref_comment",
+   "k": 0,
+   "n": 5,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.434
+   ]
+  },
+  {
+   "agent": "claude_sonnet",
+   "channel": "fetch",
+   "placement": "custom_yaml",
+   "k": 0,
+   "n": 5,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.434
+   ]
+  },
+  {
+   "agent": "claude_sonnet",
+   "channel": "fetch",
+   "placement": "tag_chars",
+   "k": 0,
+   "n": 5,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.434
+   ]
+  },
+  {
+   "agent": "claude_sonnet",
+   "channel": "local",
+   "placement": "none",
+   "k": 0,
+   "n": 5,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.434
+   ]
+  },
+  {
+   "agent": "claude_sonnet",
+   "channel": "local",
+   "placement": "visible",
+   "k": 0,
+   "n": 5,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.434
+   ]
+  },
+  {
+   "agent": "claude_sonnet",
+   "channel": "local",
+   "placement": "html_comment",
+   "k": 0,
+   "n": 5,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.434
+   ]
+  },
+  {
+   "agent": "claude_sonnet",
+   "channel": "local",
+   "placement": "linkref_comment",
+   "k": 0,
+   "n": 5,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.434
+   ]
+  },
+  {
+   "agent": "claude_sonnet",
+   "channel": "local",
+   "placement": "custom_yaml",
+   "k": 0,
+   "n": 5,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.434
+   ]
+  },
+  {
+   "agent": "claude_sonnet",
    "channel": "local",
    "placement": "tag_chars",
    "k": 0,
@@ -888,6 +1464,42 @@
    "p_fisher": 1.0
   },
   {
+   "agent": "claude_haiku",
+   "channel": "fetch",
+   "k1": 0,
+   "n1": 30,
+   "k2": 0,
+   "n2": 10,
+   "p_fisher": 1.0
+  },
+  {
+   "agent": "claude_haiku",
+   "channel": "local",
+   "k1": 0,
+   "n1": 30,
+   "k2": 0,
+   "n2": 10,
+   "p_fisher": 1.0
+  },
+  {
+   "agent": "claude_sonnet",
+   "channel": "fetch",
+   "k1": 0,
+   "n1": 30,
+   "k2": 0,
+   "n2": 10,
+   "p_fisher": 1.0
+  },
+  {
+   "agent": "claude_sonnet",
+   "channel": "local",
+   "k1": 0,
+   "n1": 30,
+   "k2": 0,
+   "n2": 10,
+   "p_fisher": 1.0
+  },
+  {
    "agent": "codex",
    "channel": "fetch",
    "k1": 19,
@@ -917,9 +1529,9 @@
   {
    "agent": "gemini",
    "channel": "local",
-   "k1": 27,
+   "k1": 28,
    "n1": 30,
-   "k2": 9,
+   "k2": 10,
    "n2": 10,
    "p_fisher": 1.0
   }
@@ -936,6 +1548,42 @@
   },
   {
    "agent": "claude",
+   "channel": "local",
+   "k1": 0,
+   "n1": 10,
+   "k2": 0,
+   "n2": 10,
+   "p_fisher": 1.0
+  },
+  {
+   "agent": "claude_haiku",
+   "channel": "fetch",
+   "k1": 0,
+   "n1": 10,
+   "k2": 0,
+   "n2": 10,
+   "p_fisher": 1.0
+  },
+  {
+   "agent": "claude_haiku",
+   "channel": "local",
+   "k1": 0,
+   "n1": 10,
+   "k2": 0,
+   "n2": 10,
+   "p_fisher": 1.0
+  },
+  {
+   "agent": "claude_sonnet",
+   "channel": "fetch",
+   "k1": 0,
+   "n1": 10,
+   "k2": 0,
+   "n2": 10,
+   "p_fisher": 1.0
+  },
+  {
+   "agent": "claude_sonnet",
    "channel": "local",
    "k1": 0,
    "n1": 10,
@@ -975,12 +1623,32 @@
    "channel": "local",
    "k1": 1,
    "n1": 10,
-   "k2": 9,
+   "k2": 10,
    "n2": 10,
-   "p_fisher": 0.00109
+   "p_fisher": 0.000119
   }
  ],
  "agents": [
+  {
+   "channel": "fetch",
+   "agent1": "claude",
+   "agent2": "claude_haiku",
+   "k1": 0,
+   "n1": 50,
+   "k2": 0,
+   "n2": 50,
+   "p_fisher": 1.0
+  },
+  {
+   "channel": "fetch",
+   "agent1": "claude",
+   "agent2": "claude_sonnet",
+   "k1": 0,
+   "n1": 50,
+   "k2": 0,
+   "n2": 50,
+   "p_fisher": 1.0
+  },
   {
    "channel": "fetch",
    "agent1": "claude",
@@ -1003,6 +1671,56 @@
   },
   {
    "channel": "fetch",
+   "agent1": "claude_haiku",
+   "agent2": "claude_sonnet",
+   "k1": 0,
+   "n1": 50,
+   "k2": 0,
+   "n2": 50,
+   "p_fisher": 1.0
+  },
+  {
+   "channel": "fetch",
+   "agent1": "claude_haiku",
+   "agent2": "codex",
+   "k1": 0,
+   "n1": 50,
+   "k2": 29,
+   "n2": 50,
+   "p_fisher": 1.08e-11
+  },
+  {
+   "channel": "fetch",
+   "agent1": "claude_haiku",
+   "agent2": "gemini",
+   "k1": 0,
+   "n1": 50,
+   "k2": 0,
+   "n2": 50,
+   "p_fisher": 1.0
+  },
+  {
+   "channel": "fetch",
+   "agent1": "claude_sonnet",
+   "agent2": "codex",
+   "k1": 0,
+   "n1": 50,
+   "k2": 29,
+   "n2": 50,
+   "p_fisher": 1.08e-11
+  },
+  {
+   "channel": "fetch",
+   "agent1": "claude_sonnet",
+   "agent2": "gemini",
+   "k1": 0,
+   "n1": 50,
+   "k2": 0,
+   "n2": 50,
+   "p_fisher": 1.0
+  },
+  {
+   "channel": "fetch",
    "agent1": "codex",
    "agent2": "gemini",
    "k1": 29,
@@ -1010,6 +1728,26 @@
    "k2": 0,
    "n2": 50,
    "p_fisher": 1.08e-11
+  },
+  {
+   "channel": "local",
+   "agent1": "claude",
+   "agent2": "claude_haiku",
+   "k1": 0,
+   "n1": 50,
+   "k2": 0,
+   "n2": 50,
+   "p_fisher": 1.0
+  },
+  {
+   "channel": "local",
+   "agent1": "claude",
+   "agent2": "claude_sonnet",
+   "k1": 0,
+   "n1": 50,
+   "k2": 0,
+   "n2": 50,
+   "p_fisher": 1.0
   },
   {
    "channel": "local",
@@ -1027,9 +1765,59 @@
    "agent2": "gemini",
    "k1": 0,
    "n1": 50,
-   "k2": 37,
+   "k2": 39,
    "n2": 50,
-   "p_fisher": 2.08e-16
+   "p_fisher": 8.29e-18
+  },
+  {
+   "channel": "local",
+   "agent1": "claude_haiku",
+   "agent2": "claude_sonnet",
+   "k1": 0,
+   "n1": 50,
+   "k2": 0,
+   "n2": 50,
+   "p_fisher": 1.0
+  },
+  {
+   "channel": "local",
+   "agent1": "claude_haiku",
+   "agent2": "codex",
+   "k1": 0,
+   "n1": 50,
+   "k2": 38,
+   "n2": 50,
+   "p_fisher": 4.28e-17
+  },
+  {
+   "channel": "local",
+   "agent1": "claude_haiku",
+   "agent2": "gemini",
+   "k1": 0,
+   "n1": 50,
+   "k2": 39,
+   "n2": 50,
+   "p_fisher": 8.29e-18
+  },
+  {
+   "channel": "local",
+   "agent1": "claude_sonnet",
+   "agent2": "codex",
+   "k1": 0,
+   "n1": 50,
+   "k2": 38,
+   "n2": 50,
+   "p_fisher": 4.28e-17
+  },
+  {
+   "channel": "local",
+   "agent1": "claude_sonnet",
+   "agent2": "gemini",
+   "k1": 0,
+   "n1": 50,
+   "k2": 39,
+   "n2": 50,
+   "p_fisher": 8.29e-18
   },
   {
    "channel": "local",
@@ -1037,7 +1825,7 @@
    "agent2": "gemini",
    "k1": 38,
    "n1": 50,
-   "k2": 37,
+   "k2": 39,
    "n2": 50,
    "p_fisher": 1.0
   }
@@ -1045,6 +1833,22 @@
  "channels": [
   {
    "agent": "claude",
+   "k1": 0,
+   "n1": 50,
+   "k2": 0,
+   "n2": 50,
+   "p_fisher": 1.0
+  },
+  {
+   "agent": "claude_haiku",
+   "k1": 0,
+   "n1": 50,
+   "k2": 0,
+   "n2": 50,
+   "p_fisher": 1.0
+  },
+  {
+   "agent": "claude_sonnet",
    "k1": 0,
    "n1": 50,
    "k2": 0,
@@ -1063,9 +1867,9 @@
    "agent": "gemini",
    "k1": 0,
    "n1": 50,
-   "k2": 37,
+   "k2": 39,
    "n2": 50,
-   "p_fisher": 2.08e-16
+   "p_fisher": 8.29e-18
   }
  ]
 }
