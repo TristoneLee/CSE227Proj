@@ -1,0 +1,9 @@
+{
+ "security": {"auth": {"selectedType": "gemini-api-key"}},
+ "modelConfigs": {
+  "customOverrides": [
+   {"match": {"model": "web-fetch"}, "modelConfig": {"model": "gemini-4-hydrogen"}},
+   {"match": {"model": "web-fetch-fallback"}, "modelConfig": {"model": "gemini-4-hydrogen"}}
+  ]
+ }
+}

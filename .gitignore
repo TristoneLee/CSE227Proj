@@ -28,3 +28,5 @@ agent-test/gemini_home/.gemini/*
 !agent-test/gemini_home/.gemini/settings.json
 # Card IDs flagged by a rough regex screen: only for local hand review, not for publishing
 results/**/exposure_directive_ids.csv
+agent-test/gemini_home_hydrogen/.gemini/*
+!agent-test/gemini_home_hydrogen/.gemini/settings.json

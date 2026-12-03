@@ -132,6 +132,17 @@ READMEs) would predict about 66 in 1.25M cards.
   random rose 454 (2025) -> 676 (2026); LLM rare positives 11 -> 16. Top-downloads 10k has
   the highest rate (887 rare cards). LLM labels, not hand-reviewed.
 
+## 2026-12-03
+- **Gemini 4 Hydrogen attempt (not in results):** `run.py --agent gemini_hydrogen` (CLI home
+  `agent-test/gemini_home_hydrogen`, web_fetch also on Hydrogen). 167/180 runs failed with exit
+  173: the free tier allows 20 requests/day for gemini-4-hydrogen, and one agent run uses several.
+  The 13 valid runs are too few to report; `summary.json` stays at 900 runs. Needs a paid key.
+- Harness: checkpoint after every run; `--only-errors` works when no runs file exists yet.
+- HF scan review (hidden text read with permission): no injection, exfiltration or
+  recommendation-manipulation payloads found. Two cards flagged for possibly inappropriate content
+  involving minors (rows n=25, n=32 of `review/hf_hand_labels.csv`); still public on 2026-12-03.
+  Reporting to HF is a human decision; do not name them in the report.
+
 ## Decisions made (and why)
 - **Pinned dataset revision and detector commit** so numbers are reproducible.
 - **Boilerplate**: text in ≥ 50 distinct cards is `common`; HF's card template alone puts
